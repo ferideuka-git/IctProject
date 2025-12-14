@@ -1,0 +1,234 @@
+/* Stili bazë */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f8bbd0 0%, #fce4ec 100%);
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 70px;
+  height: 70px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: #e91e63;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e91e63;
+}
+
+/* Seksioni i profilit */
+.profile-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  padding: 40px;
+}
+
+.profile-card {
+  background-color: #fff;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+}
+
+/* Titulli dhe hyrja */
+.profile-card h2 {
+  color: #e91e63;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.profile-card .intro {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* Forma */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+input, select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+input:focus, select:focus {
+  border-color: #e91e63;
+  outline: none;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.checkbox-group label {
+  margin-left: 8px;
+  font-size: 15px;
+  color: #444;
+}
+
+.verification {
+  margin-top: 20px;
+}
+
+.note {
+  font-size: 13px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* Butonat */
+.btn {
+  margin-top: 25px;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+  background-color: #d81b60;
+  transform: translateY(-2px);
+}
+
+/* Butoni Kthehu te Profili Im */
+.btn-secondary {
+  margin-top: 15px;
+  background-color: #f8bbd0;
+  color: #e91e63;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background-color: #e91e63;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #777;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+}
+
+/* Responsivitet për telefona */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .profile-card {
+    padding: 25px 30px;
+  }
+
+  .btn, .btn-secondary {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+
+.checkbox-group {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  width: auto;
+}
+.checkbox-group input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #e91e63;
+  cursor: pointer;
+  margin: 0;
+}
+
+.checkbox-group label {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 0;
+}
+
+

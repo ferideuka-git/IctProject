@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krijo Profil | HAND2HAND</title>
+  <link rel="stylesheet" href="KrijoProfil.css">
+
+</head>
+<body>
+  <!-- Navigimi -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="HAND2HAND Logo">
+        <h1>HAND2HAND</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="#">Ushqim</a></li>
+        <li><a href="#">Strehim</a></li>
+        <li><a href="#">Punësim</a></li>
+        <li><a href="fundraiser.html">Fundraiser</a></li>
+        <li><a href="profile.html">Profili Im</a></li>
+        <li><a href="RrethNesh.html">Rreth Nesh</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seksioni për Krijimin e Profilit -->
+  <section class="profile-section">
+    <div class="profile-card">
+      <h2>Krijo Profilin Tënd</h2>
+      <p class="intro">Plotësoni të dhënat për të krijuar ose përditësuar profilin tuaj në platformën HAND2HAND.</p>
+
+      <form>
+        <label for="emri">Emri dhe Mbiemri:</label>
+        <input type="text" id="emri" name="emri" placeholder="Shkruani emrin tuaj">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Shkruani email-in tuaj">
+
+        <label for="lokacioni">Lokacioni:</label>
+        <input type="text" id="lokacioni" name="lokacioni" placeholder="Qyteti / Rajoni">
+
+        <label for="statusi">Statusi ekonomik:</label>
+        <select id="statusi" name="statusi">
+          <option value="">Zgjidhni statusin</option>
+          <option value="vështirësi">Në vështirësi ekonomike</option>
+          <option value="papunë">Pa punë</option>
+          <option value="në kërkim ndihme">Në kërkim ndihme</option>
+        </select>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="homeless" name="homeless">
+          <label for="homeless">Jam pa strehim (homeless)</label>
+        </div>
+
+        <div class="verification">
+          <label for="verifikim">Dokument verifikimi:</label>
+          <input type="file" id="verifikim" name="verifikim" accept=".jpg, .png, .pdf">
+          <p class="note">Kjo ndihmon që profili juaj të verifikohet si person real në vështirësi ekonomike.</p>
+        </div>
+
+        <button type="submit" class="btn">Ruaj të dhënat</button>
+        <a href="profile.html" class="btn-secondary">Kthehu te Profili Im</a>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 HAND2HAND | Të gjitha të drejtat e rezervuara</p>
+  </footer>
+</body>
+</html>

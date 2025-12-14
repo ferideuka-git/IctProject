@@ -1,0 +1,214 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navigimi */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 70px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+}
+
+.logo h1 {
+  color: #e91e63;
+  font-size: 22px;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e91e63;
+}
+
+/* Hero */
+.hero {
+  background-color: #f48fb1;
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* Seksionet */
+.markets, .discounts {
+  padding: 60px 10%;
+  background-color: #fde4ec;
+  text-align: center;
+}
+
+.markets h2, .discounts h2 {
+  color: #e91e63;
+  margin-bottom: 40px;
+}
+
+.market-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.market-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.market-card:hover {
+  transform: translateY(-5px);
+}
+
+.market-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain; 
+  background-color: #fff; 
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px; 
+}
+
+
+.market-card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.market-card p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.badge {
+  background-color: #e91e63;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.badge.discount {
+  background-color: #d81b60;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.btn-donate {
+  display: inline-block;
+  background-color: #e91e63; /* Rozë e njejtë si në pjesën poshtë */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-donate:hover {
+  background-color: #ad1457;
+}
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8bbd0;
+  color: #333;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 10px 0;
+  min-width: 230px;
+  z-index: 100;
+}
+
+.dropdown-menu li {
+  list-style: none;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f8bbd0;
+  color: #e91e63;
+}
+
+/* Shfaq dropdown kur kalohet miu */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+

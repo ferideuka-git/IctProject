@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trajnime Profesionale | HAND2HAND</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fde4ec;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 70px;
+      background-color: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 55px;
+      height: 55px;
+    }
+
+    .logo h1 {
+      color: #e91e63;
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #e91e63;
+    }
+
+    /* Hero */
+    .hero {
+      background-color: #f48fb1;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* Trajnimet */
+    .trainings {
+      padding: 60px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+      justify-content: center;
+    }
+
+    .training-card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      transition: transform 0.3s;
+      text-align: left;
+    }
+
+    .training-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .training-card h3 {
+      color: #e91e63;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .training-card p {
+      font-size: 15px;
+      color: #555;
+      margin: 6px 0;
+    }
+
+    .btn-apply {
+      display: block;
+      text-align: center;
+      background-color: #e91e63;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    .btn-apply:hover {
+      background-color: #ad1457;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #f8bbd0;
+      color: #333;
+      margin-top: 50px;
+    }
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      padding: 10px 0;
+      min-width: 230px;
+      z-index: 100;
+    }
+
+    .dropdown-menu li {
+      list-style: none;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      padding: 10px 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .dropdown-menu a:hover {
+      background-color: #f8bbd0;
+      color: #e91e63;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="HAND2HAND Logo">
+        <h1>HAND2HAND</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Ushqim</a>
+          <ul class="dropdown-menu">
+            <li><a href="marketfinder.html">MarketFinder</a></li>
+            <li><a href="kuzhinasociale.html">Kuzhina Sociale</a></li>
+            <li><a href="qendrandihmesushqimore.html">Qendrat e Ndihmës Ushqimore</a></li>
+          </ul>
+        </li>
+
+
+
+        <li class="dropdown">
+          <a href="strehimi.html">Strehim</a>
+          <ul class="dropdown-menu">
+            <li><a href="qendrastrehimitperkohshem.html">Qendrat e Strehimit</a></li>
+            <li><a href="affordhome.html">AffordHome</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#" class="active">Punësim</a>
+          <ul class="dropdown-menu">
+            <li><a href="konkursepune.html">Konkurse Pune</a></li>
+            <li><a href="trajnimeprofesionale.html">Trajnime Profesionale</a></li>
+          </ul>
+        </li>
+
+        <li><a href="fundraiser.html">Fundraiser</a></li>
+        <li><a href="profile.html">Profili Im</a></li>
+        <li><a href="RrethNesh.html">Rreth Nesh</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Trajnime Profesionale</h2>
+    <p>Zhvilloni aftësitë tuaja përmes trajnimeve falas nga partnerët e HAND2HAND.</p>
+  </section>
+
+  <!-- Trajnimet -->
+  <section class="trainings">
+
+    <div class="training-card">
+      <h3>Trajnim për Programim Web</h3>
+      <p><strong>Institucioni:</strong> Prishtina Tech Academy</p>
+      <p><strong>Kohëzgjatja:</strong> 3 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 25 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+    <div class="training-card">
+      <h3>Trajnim për Kontabilitet Bazik</h3>
+      <p><strong>Institucioni:</strong> FinEdu Center</p>
+      <p><strong>Kohëzgjatja:</strong> 2 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 20 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+    <div class="training-card">
+      <h3>Trajnim për Marketing Digjital</h3>
+      <p><strong>Institucioni:</strong> Digital Academy</p>
+      <p><strong>Kohëzgjatja:</strong> 4 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 28 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+    <div class="training-card">
+      <h3>Trajnim për Zhvillim Personal</h3>
+      <p><strong>Institucioni:</strong> EduKos</p>
+      <p><strong>Kohëzgjatja:</strong> 1 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 30 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+    <div class="training-card">
+      <h3>Trajnim për Dizajn Grafik</h3>
+      <p><strong>Institucioni:</strong> ArtLab Studio</p>
+      <p><strong>Kohëzgjatja:</strong> 3 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 22 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+    <div class="training-card">
+      <h3>Trajnim për Shërbim Klienti</h3>
+      <p><strong>Institucioni:</strong> CareerBoost Center</p>
+      <p><strong>Kohëzgjatja:</strong> 1 muaj</p>
+      <p><strong>Afati i aplikimit:</strong> 18 Dhjetor 2025</p>
+      <a href="aplikotrajnim.html" class="btn-apply">Apliko për Trajnim</a>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 HAND2HAND | Të gjitha të drejtat e rezervuara</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albi Market Zbritje | HAND2HAND</title>
+  <link rel="stylesheet" href="meridian.css">
+  <style>
+    body {
+      background-color: #fde4ec;
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hero {
+      background-color: #f48fb1;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .category {
+      padding: 50px 10%;
+      text-align: center;
+    }
+
+    .category h2 {
+      color: #e91e63;
+      margin-bottom: 40px;
+    }
+
+    .discount-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .discount-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .discount-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .discount-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .discount-card h3 {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .price {
+      color: #e91e63;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      margin-left: 10px;
+      font-size: 15px;
+    }
+
+    .footer {
+      text-align: center;
+      background-color: #f8bbd0;
+      padding: 20px;
+      margin-top: 40px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="HAND2HAND Logo">
+        <h1>HAND2HAND</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="marketfinder.html" class="active">Ushqim</a></li>
+        <li><a href="#">Strehim</a></li>
+        <li><a href="#">Punësim</a></li>
+        <li><a href="fundraiser.html">Fundraiser</a></li>
+        <li><a href="profile.html">Profili Im</a></li>
+        <li><a href="RrethNesh.html">Rreth Nesh</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Albi Market – Produktet me zbritje javore</h2>
+    <p>Shfrytëzo ofertat më të mira të javës .</p>
+  </section>
+
+  <!-- Produktet me zbritje -->
+  <section class="category">
+    <h2>Produkte me Zbritje</h2>
+    <div class="discount-grid">
+
+      <div class="discount-card">
+        <img src="cereal.jpg" alt="Kellogg’s Corn Flakes">
+        <h3>Drithëra Kellogg’s Corn Flakes 500g</h3>
+        <p><span class="price">2.49€</span> <span class="old-price">3.39€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="cheese1.jpg" alt="Djathë Gouda 500g">
+        <h3>Djathë Gouda 500g</h3>
+        <p><span class="price">3.49€</span> <span class="old-price">4.59€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="juice.jpg" alt="Lëng Portokalli Bravo 1L">
+        <h3>Lëng Portokalli Phaner 1L</h3>
+        <p><span class="price">1.15€</span> <span class="old-price">1.59€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="toothpaste.webp" alt="Pastë Dhëmbësh Colgate">
+        <h3>Pastë Dhëmbësh Colgate 100ml</h3>
+        <p><span class="price">1.49€</span> <span class="old-price">2.19€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="patatina.jpg" alt="Patatina Pringles">
+        <h3>Patatina Pringles 165g</h3>
+        <p><span class="price">1.99€</span> <span class="old-price">2.99€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="kafe.avif" alt="Kafe Jacobs 200g">
+        <h3>Kafe Jacobs 200g</h3>
+        <p><span class="price">4.49€</span> <span class="old-price">5.99€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="uje.png" alt="Ujë Rugova 1.5L">
+        <h3>Ujë Rugova 1.5L</h3>
+        <p><span class="price">0.29€</span> <span class="old-price">0.49€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="persil.jpeg" alt="Detergjent Persil 1.5L">
+        <h3>Detergjent Persil 1.5L</h3>
+        <p><span class="price">5.49€</span> <span class="old-price">7.29€</span></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 HAND2HAND | Të gjitha të drejtat e rezervuara</p>
+  </footer>
+
+</body>
+</html>

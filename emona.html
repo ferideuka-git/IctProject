@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emona Center Zbritje | HAND2HAND</title>
+  <link rel="stylesheet" href="meridian.css">
+  <style>
+    body {
+      background-color: #fde4ec;
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hero {
+      background-color: #f48fb1;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .category {
+      padding: 50px 10%;
+      text-align: center;
+    }
+
+    .category h2 {
+      color: #e91e63;
+      margin-bottom: 40px;
+    }
+
+    .discount-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .discount-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .discount-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .discount-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .discount-card h3 {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .price {
+      color: #e91e63;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      margin-left: 10px;
+      font-size: 15px;
+    }
+
+    .footer {
+      text-align: center;
+      background-color: #f8bbd0;
+      padding: 20px;
+      margin-top: 40px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="HAND2HAND Logo">
+        <h1>HAND2HAND</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="marketfinder.html" class="active">Ushqim</a></li>
+        <li><a href="#">Strehim</a></li>
+        <li><a href="#">Punësim</a></li>
+        <li><a href="fundraiser.html">Fundraiser</a></li>
+        <li><a href="profile.html">Profili Im</a></li>
+        <li><a href="RrethNesh.html">Rreth Nesh</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Emona Center – Produktet me zbritje javore</h2>
+    <p>Shfrytëzo ofertat më të mira të javës .</p>
+  </section>
+
+  <!-- Produktet me zbritje -->
+  <section class="category">
+    <h2>Produkte me Zbritje</h2>
+    <div class="discount-grid">
+
+      <div class="discount-card">
+        <img src="mish.png" alt="Mish i bluar">
+        <h3>Mish i bluar 1kg</h3>
+        <p><span class="price">4.79€</span> <span class="old-price">5.99€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="potato.jpg" alt="Patate">
+        <h3>Patate 1kg</h3>
+        <p><span class="price">0.59€</span> <span class="old-price">0.89€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="oriz.jpg" alt="Oriz">
+        <h3>Oriz 1kg</h3>
+        <p><span class="price">0.79€</span> <span class="old-price">1.10€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="veze.png" alt="Vezë">
+        <h3>Vezë 10 copë</h3>
+        <p><span class="price">1.89€</span> <span class="old-price">2.39€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="flour.png" alt="Miell 5kg">
+        <h3>Miell 5kg</h3>
+        <p><span class="price">2.49€</span> <span class="old-price">3.19€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="vaj.jpg" alt="Vaj Lule Dielli">
+        <h3>Vaj Lule Dielli 1L</h3>
+        <p><span class="price">1.29€</span> <span class="old-price">1.69€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="eurokrem.jpg" alt="Krem Çokollate Eurocrem">
+        <h3>Krem Çokollate Eurocrem 500g</h3>
+        <p><span class="price">2.39€</span> <span class="old-price">3.29€</span></p>
+      </div>
+
+      <div class="discount-card">
+        <img src="sugar.jpeg" alt="Sheqer 1kg">
+        <h3>Sheqer 1kg</h3>
+        <p><span class="price">0.75€</span> <span class="old-price">1.05€</span></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 HAND2HAND | Të gjitha të drejtat e rezervuara</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+/* Stili i përgjithshëm */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navigimi */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logoja dhe titulli */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 80px;     /* logo më e madhe */
+  height: 80px;
+  margin-right: 15px;
+}
+
+.logo h1 {
+  color: #e91e63;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Lidhjet e navigimit */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #e91e63;
+}
+
+/* Seksioni Kryesor (Hero Section) */
+.hero {
+  height: 80vh;
+  background: linear-gradient(rgba(233, 30, 99, 0.8), rgba(233, 30, 99, 0.8)),
+              url('background.jpg') center/cover no-repeat;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 15%;
+}
+
+.hero-content h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn {
+  background-color: white;
+  color: #e91e63;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  border: 2px solid white;
+}
+
+.btn:hover {
+  background-color: #f8bbd0;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background-color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #777;
+  border-top: 1px solid #eee;
+}
+
+/* Responsivitet për telefona */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero-content h2 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .logo img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+/* FOOTER KONTAKT */
+.footer {
+  background-color: #f9c5d5; /* rozë pastel */
+  color: #333;
+  padding: 50px 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+.footer-logo {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.footer h3 {
+  color: #e91e63;
+  margin-bottom: 10px;
+}
+
+.footer-address {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-right h4 {
+  color: #e91e63;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+  filter: invert(36%) sepia(69%) saturate(3040%) hue-rotate(317deg) brightness(102%) contrast(97%);
+}
+
+/* Policy links */
+.policy-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.policy-links a {
+  color: #444;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.policy-links a:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Responsivitet për telefona */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+
+  .social-icons,
+  .policy-links {
+    justify-content: center;
+  }
+}
+
+/* Dropdown Menu */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 10px 0;
+  min-width: 230px;
+  z-index: 100;
+}
+
+.dropdown-menu li {
+  list-style: none;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f8bbd0;
+  color: #e91e63;
+}
+
+/* Shfaq dropdown kur kalohet miu */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
