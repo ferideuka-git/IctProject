@@ -3,257 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AffordHome | HAND2HAND</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Poppins', sans-serif;
-      background-color: #fde4ec;
-      color: #333;
-    }
-
-    /* Navbar */
-    .navbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 15px 70px;
-      background-color: #fff;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .logo img {
-      width: 55px;
-      height: 55px;
-    }
-
-    .logo h1 {
-      color: #e91e63;
-      font-size: 22px;
-      margin: 0;
-    }
-
-    .nav-links {
-      display: flex;
-      list-style: none;
-      gap: 30px;
-      margin: 0;
-      padding: 0;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: #333;
-      font-weight: 500;
-      font-size: 16px;
-      transition: color 0.3s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: #e91e63;
-    }
-
-    /* Hero */
-    .hero {
-      background-color: #f48fb1;
-      color: white;
-      text-align: center;
-      padding: 80px 20px;
-    }
-
-    .hero h2 {
-      font-size: 36px;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      font-size: 18px;
-    }
-
-    /* Dy divat kryesore */
-    .homes {
-      padding: 60px 10%;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 40px;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .home-card {
-      background-color: white;
-      border-radius: 15px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-      padding: 25px;
-      width: 400px;
-      transition: transform 0.3s;
-    }
-
-    .home-card:hover {
-      transform: translateY(-5px);
-    }
-
-    .home-card img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-radius: 10px;
-      margin-bottom: 15px;
-    }
-
-    .home-card h3 {
-      color: #e91e63;
-      margin-bottom: 10px;
-      font-size: 22px;
-    }
-
-    .btn-view {
-      display: inline-block;
-      background-color: #e91e63;
-      color: white;
-      padding: 10px 25px;
-      border-radius: 20px;
-      text-decoration: none;
-      font-weight: 600;
-      margin-top: 10px;
-      transition: background 0.3s;
-    }
-
-    .btn-view:hover {
-      background-color: #ad1457;
-    }
-
-    /* Footer */
-    .footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #f8bbd0;
-      color: #333;
-      margin-top: 50px;
-    }
-
-    /* Dropdown */
-    .dropdown {
-      position: relative;
-    }
-
-    .dropdown-menu {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      background-color: #fff;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-      border-radius: 8px;
-      padding: 10px 0;
-      min-width: 230px;
-      z-index: 100;
-    }
-
-    .dropdown-menu li {
-      list-style: none;
-    }
-
-    .dropdown-menu a {
-      display: block;
-      padding: 10px 20px;
-      text-decoration: none;
-      color: #333;
-      font-weight: 500;
-      transition: background 0.3s, color 0.3s;
-    }
-
-    .dropdown-menu a:hover {
-      background-color: #f8bbd0;
-      color: #e91e63;
-    }
-
-    .dropdown:hover .dropdown-menu {
-      display: block;
-    }
-  </style>
+  <title>HAND2HAND</title>
+  <link rel="stylesheet" href="main.css">
 </head>
 <body>
-
-  <!-- Navbar -->
+  <!-- Navigimi Kryesor -->
   <header>
     <nav class="navbar">
       <div class="logo">
         <img src="logo.png" alt="HAND2HAND Logo">
         <h1>HAND2HAND</h1>
       </div>
-      <ul class="nav-links">
-        <li><a href="main.html">Home</a></li>
+<ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
 
-        <li class="dropdown">
-          <a href="#">Ushqim</a>
-          <ul class="dropdown-menu">
-            <li><a href="marketfinder.html">MarketFinder</a></li>
-            <li><a href="kuzhinasociale.html">Kuzhina Sociale</a></li>
-            <li><a href="qendrandihmesushqimore.html">Qendrat e Ndihmës Ushqimore</a></li>
-          </ul>
-        </li>
+  <li class="dropdown">
+    <a href="#">Ushqim</a>
+    <ul class="dropdown-menu">
+      <li><a href="marketfinder.html">MarketFinder</a></li>
+      <li><a href="kuzhinasociale.html">Kuzhina Sociale</a></li>
+      <li><a href="qendrandihmesushqimore.html">Qendrat e Ndihmës Ushqimore</a></li>
+    </ul>
+  </li>
 
-        <li class="dropdown">
-          <a href="#" class="active">Strehim</a>
-          <ul class="dropdown-menu">
-            <li><a href="qendrastrehimitperkohshem.html">Qendrat e Strehimit të Përkohshëm</a></li>
-            <li><a href="affordhome.html">AffordHome</a></li>
-          </ul>
-        </li>
 
-        <li class="dropdown">
-          <a href="#">Punësim</a>
-          <ul class="dropdown-menu">
-            <li><a href="konkursepune.html">Konkurse Pune</a></li>
-            <li><a href="trajnimeprofesionale.html">Trajnime Profesionale</a></li>
-          </ul>
-        </li>
+  <li class="dropdown">
+  <a href="#">Strehim</a>
+  <ul class="dropdown-menu">
+    <li><a href="qendrastrehimitperkohshem.html">Qendrat e Strehimit të Përkohshëm</a></li>
+    <li><a href="affordhome.html">AffordHome</a></li>
+  </ul>
+</li>
 
-        <li><a href="fundraiser.html">Fundraiser</a></li>
-        <li><a href="profile.html">Profili Im</a></li>
-        <li><a href="RrethNesh.html">Rreth Nesh</a></li>
-      </ul>
+<li class="dropdown">
+    <a href="#">Punësim</a>
+    <ul class="dropdown-menu">
+      <li><a href="konkursepune.html">Konkurse Pune</a></li>
+      <li><a href="trajnimeprofesionale.html">Trajnime Profesionale</a></li>
+    </ul>
+  </li>
+  <li><a href="fundraiser.html">Fundraiser</a></li>
+  <li><a href="profile.html">Profili Im</a></li>
+  <li><a href="RrethNesh.html">Rreth Nesh</a></li>
+</ul>
+
     </nav>
   </header>
 
-  <!-- Hero -->
+  <!-- Pjesa Kryesore e Faqes -->
   <section class="hero">
-    <h2>AffordHome</h2>
-    <p>Banesa dhe shtëpi me çmime të përballueshme për persona dhe familje në nevojë.</p>
-  </section>
-
-  <!-- Dy divat kryesore -->
-  <section class="homes">
-    <div class="home-card">
-      <img src="banesa.webp" alt="Banesa">
-      <h3>Banesa</h3>
-      <p>Ofrojmë çmimet më të lira të banesave me qera, duke siguruar zgjidhje të përballueshme personat për në vështirësi ekonomike.</p>
-      <a href="banesa.html" class="btn-view">Shiko më shumë</a>
-    </div>
-
-    <div class="home-card">
-      <img src="shtepi.jpg" alt="Shtëpi">
-      <h3>Shtëpi</h3>
-       <p>Ofrojmë çmimet më të lira të shtëpive me qera, duke siguruar zgjidhje të përballueshme personat për në vështirësi ekonomike.</p>
-      <a href="shtepi.html" class="btn-view">Shiko më shumë</a>
+    <div class="hero-content">
+      <h2>Lidh njerëzit që kanë nevojë me ata që duan të ndihmojnë</h2>
+      <p>HAND2HAND është një platformë që ofron qasje në ushqim të përballueshëm, strehim, mundësi pune dhe fushata mbështetjeje për personat në vështirësi ekonomike.</p>
+      <a href="profile.html" class="btn">Bëhu pjesë</a>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer">
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <img src="logo.png" alt="HAND2HAND Logo" class="footer-logo">
+      <h3>HAND2HAND</h3>
+      <p class="footer-address">Rr. Nënë Tereza, Prishtinë<br> Republika e Kosovës</p>
+      <p><strong>Email:</strong> contact@hand2hand.org</p>
+      <p><strong>Tel:</strong> +383 44 123 456</p>
+    </div>
+
+    <div class="footer-right">
+      <h4>Na Ndiqni</h4>
+      <div class="social-icons">
+        <a href="#"><img src="facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="linkedin.png" alt="LinkedIn"></a>
+        <a href="#"><img src="youtube.png" alt="YouTube"></a>
+      </div>
+      <div class="policy-links">
+        <a href="privacypolicy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookies Policy</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
     <p>© 2025 HAND2HAND | Të gjitha të drejtat e rezervuara</p>
-  </footer>
-
-</body>
-</html>
+  </div>
+</footer>
